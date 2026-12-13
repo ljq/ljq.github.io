@@ -310,13 +310,13 @@
     
     <category term="AI" scheme="https://www.wdft.com/tags/AI/"/>
     
-    <category term="LLM" scheme="https://www.wdft.com/tags/LLM/"/>
-    
     <category term="Agent" scheme="https://www.wdft.com/tags/Agent/"/>
     
-    <category term="Agent-Harness" scheme="https://www.wdft.com/tags/Agent-Harness/"/>
+    <category term="LLM" scheme="https://www.wdft.com/tags/LLM/"/>
     
     <category term="Agent-framework" scheme="https://www.wdft.com/tags/Agent-framework/"/>
+    
+    <category term="Agent-Harness" scheme="https://www.wdft.com/tags/Agent-Harness/"/>
     
   </entry>
   
